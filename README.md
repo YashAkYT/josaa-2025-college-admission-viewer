@@ -14,15 +14,15 @@ A simple, browser-based viewer for **JoSAA 2025 counselling data**. It combines 
 
 ## Live Demo
 
-[Open College Admission Data Viewer](https://yashakyt.github.io/JEOSA_2025_Website_and_Data/)
+[Open College Admission Data Viewer](https://yashakyt.github.io/josaa-2025-college-admission-viewer/)
 
 ## Running Locally
 
 Clone the repository:
 
 ```bash
-git clone https://github.com/YashAkYT/JEOSA_2025_Website_and_Data.git
-cd JEOSA_2025_Website_and_Data
+git clone https://github.com/YashAkYT/josaa-2025-college-admission-viewer.git
+cd josaa-2025-college-admission-viewer
 ```
 
 Start a local HTTP server using Python:
